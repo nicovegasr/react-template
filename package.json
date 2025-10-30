@@ -14,6 +14,8 @@
     "@tanstack/react-query-devtools": "5.51.16",
     "@types/node": "20.14.8",
     "axios": "1.7.2",
+    "browserslist-db": "latest",
+    "caniuse-lite": "^1.0.30001751",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "react-router-dom": "6.23.1",

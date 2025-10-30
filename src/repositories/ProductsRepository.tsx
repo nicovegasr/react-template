@@ -4,11 +4,11 @@ import { envs } from "../environment/getEnvs";
 
 const ProductsRepository = () => {
 
-    const baseUrl = envs.auth_url;
+    const baseUrl = envs.products_url;
 
-    const getHealthcheck = useData<String>({
+    const getHealthcheck = useData<Object>({
         key: 'productsHealthcheck',
-        fetcher: () => http.get<String>(baseUrl + `/api/v1/products/healthcheck`),
+        fetcher: () => http.get<Object>(baseUrl + `/actuator/health`),
     })
 
     return {
